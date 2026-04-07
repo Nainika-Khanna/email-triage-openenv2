@@ -1,0 +1,12 @@
+[
+  {"email": "I was charged twice this month.", "label": "billing"},
+  {"email": "I cannot login to my account.", "label": "account"},
+  {"email": "Can you give me a product demo?", "label": "sales"},
+  {"email": "The app crashes when I click submit.", "label": "technical"},
+  {"email": "Buy cheap watches now!!!", "label": "spam"},
+  {"email": "Refund my subscription payment.", "label": "billing"},
+  {"email": "Reset my password please.", "label": "account"},
+  {"email": "I want to schedule a sales call.", "label": "sales"},
+  {"email": "Error 500 on dashboard.", "label": "technical"},
+  {"email": "Click here to win free iPhone!!!", "label": "spam"}
+]
